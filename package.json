@@ -1,0 +1,56 @@
+{
+  "name": "@datacircle/reveal-plugin",
+  "version": "0.1.0",
+  "description": "Find the best GTM APIs. Tables of Datacircle's API scores and prices in your reveal.js slides, from the open API, with no key.",
+  "keywords": [
+    "reveal.js",
+    "revealjs",
+    "reveal-plugin",
+    "reveal.js-plugin",
+    "slides",
+    "presentation",
+    "datacircle",
+    "gtm",
+    "gtm-apis",
+    "api",
+    "api-pricing"
+  ],
+  "homepage": "https://datacircle.dev",
+  "bugs": {
+    "url": "https://github.com/waynehamadi/reveal-plugin-datacircle/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/waynehamadi/reveal-plugin-datacircle.git"
+  },
+  "license": "MIT",
+  "author": "Datacircle <wayne@datacircle.dev> (https://datacircle.dev)",
+  "contributors": [
+    "Wayne Hamadi <wayne@datacircle.dev>"
+  ],
+  "main": "datacircle.js",
+  "module": "datacircle.mjs",
+  "types": "datacircle.d.ts",
+  "exports": {
+    ".": {
+      "types": "./datacircle.d.ts",
+      "import": "./datacircle.mjs",
+      "default": "./datacircle.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "jsdelivr": "datacircle.js",
+  "unpkg": "datacircle.js",
+  "files": [
+    "datacircle.js",
+    "datacircle.mjs",
+    "datacircle.d.ts"
+  ],
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node tests/run.mjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
